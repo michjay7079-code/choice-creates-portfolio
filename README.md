@@ -14,7 +14,7 @@ Open `index.html` in a browser. The 3D hero requires an internet connection to l
 This is a static site. Connect this repository to Cloudflare Pages and use:
 - Framework preset: None
 - Build command: leave blank
-- Build output directory: /
+- Build output directory: .
 - Root directory: /
 
 ## Notes
